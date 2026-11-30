@@ -19,7 +19,7 @@ const roleBadgeColor: Record<string, string> = {
 };
 
 export default function AdminRolesTab() {
-  const { isDark, toggleTheme } = useTheme();
+  const { isDark } = useTheme();
   const h2Style: React.CSSProperties = {
     display: "flex", alignItems: "center", gap: "8px",
     justifyContent: "center", color: isDark ? "#dbdbdb" : undefined,
