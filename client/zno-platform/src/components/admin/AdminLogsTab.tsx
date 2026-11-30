@@ -7,7 +7,7 @@ import {
 import { useTheme } from '../../context/ThemeContext';
 
 function AdminLogsTab() {
-  const { isDark, toggleTheme } = useTheme();
+  const { isDark } = useTheme();
   const [logs, setLogs] = useState<any[]>([]);
   const [loading, setLoading] = useState(true);
   const [userFilter, setUserFilter] = useState("");
