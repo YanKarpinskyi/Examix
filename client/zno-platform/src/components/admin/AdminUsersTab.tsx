@@ -16,7 +16,7 @@ interface UserProfile {
 }
 
 function AdminUsersTab() {
-  const { isDark, toggleTheme } = useTheme();
+  const { isDark } = useTheme();
   
   const [users, setUsers] = useState<UserProfile[]>([]);
   const [loading, setLoading] = useState(true);
